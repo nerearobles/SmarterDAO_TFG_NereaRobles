@@ -1,0 +1,1286 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-12-20",
+  "fictionalData": true,
+  "description": "Instantánea ficticia de Smarter DAO: cuentas, proyectos, asignaciones, entregas y valoraciones. Sin fotos personales ni hashes de contraseñas.",
+  "users": [
+    {
+      "key": "lucia",
+      "name": "Lucía Navarro",
+      "email": "lucia.navarro@bravaretail.example",
+      "role": "client",
+      "companyName": "Brava Retail",
+      "department": "Digital Product",
+      "website": "https://bravaretail.example",
+      "description": "Independent retail group connecting local brands with a modern omnichannel shopping experience.",
+      "location": "Madrid, Spain",
+      "githubUsername": null,
+      "portfolioUrl": null,
+      "bio": null,
+      "background": null,
+      "developerRole": null,
+      "skills": null,
+      "languages": null,
+      "canConsult": false,
+      "availability": null,
+      "createdAt": "2026-09-10T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:13.878Z"
+    },
+    {
+      "key": "marcos",
+      "name": "Marcos Vidal",
+      "email": "marcos.vidal@circularis.example",
+      "role": "client",
+      "companyName": "Circularis Energy",
+      "department": "Operations & Sustainability",
+      "website": "https://circularis.example",
+      "description": "Energy services company helping commercial buildings monitor consumption and plan efficiency improvements.",
+      "location": "Valencia, Spain",
+      "githubUsername": null,
+      "portfolioUrl": null,
+      "bio": null,
+      "background": null,
+      "developerRole": null,
+      "skills": null,
+      "languages": null,
+      "canConsult": false,
+      "availability": null,
+      "createdAt": "2026-09-10T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:13.893Z"
+    },
+    {
+      "key": "elena",
+      "name": "Elena Campos",
+      "email": "elena.campos@aulahorizonte.example",
+      "role": "client",
+      "companyName": "Aula Horizonte",
+      "department": "Learning Experience",
+      "website": "https://aulahorizonte.example",
+      "description": "Professional training company delivering practical online courses for small business teams.",
+      "location": "Barcelona, Spain",
+      "githubUsername": null,
+      "portfolioUrl": null,
+      "bio": null,
+      "background": null,
+      "developerRole": null,
+      "skills": null,
+      "languages": null,
+      "canConsult": false,
+      "availability": null,
+      "createdAt": "2026-09-10T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:13.895Z"
+    },
+    {
+      "key": "andrea",
+      "name": "Andrea Soler",
+      "email": "andrea.soler@smarter.example",
+      "role": "dev",
+      "companyName": null,
+      "department": null,
+      "website": null,
+      "description": null,
+      "location": "Madrid, Spain",
+      "githubUsername": null,
+      "portfolioUrl": null,
+      "bio": "Product consultant & full-stack engineer focused on clear requirements, maintainable software and dependable delivery.",
+      "background": "8 years translating business requirements into delivery plans for commerce and service platforms.",
+      "developerRole": "Product consultant & full-stack engineer",
+      "skills": "React, TypeScript, Node.js, PostgreSQL, Product discovery",
+      "languages": "es,en",
+      "canConsult": true,
+      "availability": "20–30 hours per week",
+      "createdAt": "2026-09-12T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:13.896Z"
+    },
+    {
+      "key": "diego",
+      "name": "Diego Martín",
+      "email": "diego.martin@smarter.example",
+      "role": "dev",
+      "companyName": null,
+      "department": null,
+      "website": null,
+      "description": null,
+      "location": "Valencia, Spain",
+      "githubUsername": null,
+      "portfolioUrl": null,
+      "bio": "Technical consultant & backend engineer focused on clear requirements, maintainable software and dependable delivery.",
+      "background": "10 years designing operational software and coordinating small engineering teams.",
+      "developerRole": "Technical consultant & backend engineer",
+      "skills": "Node.js, PostgreSQL, REST APIs, System architecture, Testing",
+      "languages": "es,en",
+      "canConsult": true,
+      "availability": "20–30 hours per week",
+      "createdAt": "2026-09-12T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:13.898Z"
+    },
+    {
+      "key": "sofia",
+      "name": "Sofía Herrera",
+      "email": "sofia.herrera@smarter.example",
+      "role": "dev",
+      "companyName": null,
+      "department": null,
+      "website": null,
+      "description": null,
+      "location": "Seville, Spain",
+      "githubUsername": null,
+      "portfolioUrl": null,
+      "bio": "Frontend engineer focused on clear requirements, maintainable software and dependable delivery.",
+      "background": "5 years building responsive customer portals and accessible design systems.",
+      "developerRole": "Frontend engineer",
+      "skills": "React, TypeScript, CSS, Accessibility, Vitest",
+      "languages": "es,en",
+      "canConsult": false,
+      "availability": "20–30 hours per week",
+      "createdAt": "2026-09-12T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:13.899Z"
+    },
+    {
+      "key": "pablo",
+      "name": "Pablo Ríos",
+      "email": "pablo.rios@smarter.example",
+      "role": "dev",
+      "companyName": null,
+      "department": null,
+      "website": null,
+      "description": null,
+      "location": "Zaragoza, Spain",
+      "githubUsername": null,
+      "portfolioUrl": null,
+      "bio": "Backend engineer focused on clear requirements, maintainable software and dependable delivery.",
+      "background": "6 years developing secure APIs, data models and integrations for business applications.",
+      "developerRole": "Backend engineer",
+      "skills": "Node.js, Express, PostgreSQL, Prisma, API testing",
+      "languages": "es,en",
+      "canConsult": false,
+      "availability": "20–30 hours per week",
+      "createdAt": "2026-09-12T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:13.901Z"
+    },
+    {
+      "key": "nuria",
+      "name": "Nuria Vega",
+      "email": "nuria.vega@smarter.example",
+      "role": "dev",
+      "companyName": null,
+      "department": null,
+      "website": null,
+      "description": null,
+      "location": "Barcelona, Spain",
+      "githubUsername": null,
+      "portfolioUrl": null,
+      "bio": "UX engineer focused on clear requirements, maintainable software and dependable delivery.",
+      "background": "4 years combining interface design with frontend implementation for digital services.",
+      "developerRole": "UX engineer",
+      "skills": "React, Figma, Design systems, CSS, Accessibility",
+      "languages": "es,en",
+      "canConsult": false,
+      "availability": "20–30 hours per week",
+      "createdAt": "2026-09-12T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:13.902Z"
+    },
+    {
+      "key": "adrian",
+      "name": "Adrián Costa",
+      "email": "adrian.costa@smarter.example",
+      "role": "dev",
+      "companyName": null,
+      "department": null,
+      "website": null,
+      "description": null,
+      "location": "Bilbao, Spain",
+      "githubUsername": null,
+      "portfolioUrl": null,
+      "bio": "Full-stack engineer focused on clear requirements, maintainable software and dependable delivery.",
+      "background": "7 years delivering dashboards, scheduling tools and reliable end-to-end workflows.",
+      "developerRole": "Full-stack engineer",
+      "skills": "React, Node.js, PostgreSQL, Docker, Playwright",
+      "languages": "es,en",
+      "canConsult": false,
+      "availability": "20–30 hours per week",
+      "createdAt": "2026-09-12T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:13.903Z"
+    }
+  ],
+  "projects": [
+    {
+      "key": "brava-commerce",
+      "clientKey": "lucia",
+      "consultantKey": "andrea",
+      "title": "SD-WAN Monitoring and 5G Failover",
+      "summary": "Track fibre outages and 5G backup links across 24 stores so support teams can see which checkouts are at risk.",
+      "description": "Brava Retail uses a managed SD-WAN service. When a store loses its fibre connection, payment terminals should switch to a 5G router. Build a read-only portal that combines circuit inventory with controller events and shows how long each store ran on backup.",
+      "url": null,
+      "projectType": "Web application",
+      "budget": "10k_50k",
+      "deliveryTime": "1_3m",
+      "deliveryDate": null,
+      "status": "ProjectInProgress",
+      "version": 10,
+      "rejectionReason": null,
+      "submittedAt": "2026-10-02T10:00:00.000Z",
+      "reviewedAt": "2026-10-04T10:00:00.000Z",
+      "scopeRejectionReason": null,
+      "scopeSubmittedAt": "2026-10-08T10:00:00.000Z",
+      "scopeReviewedAt": "2026-10-10T10:00:00.000Z",
+      "createdAt": "2026-10-01T10:00:00.000Z",
+      "updatedAt": "2026-12-08T18:07:29.425Z",
+      "objectives": [
+        {
+          "text": "Show the primary and backup circuit for each store and identify the link carrying traffic.",
+          "position": 0
+        },
+        {
+          "text": "Measure the interval between a fibre outage and the first successful probe over 5G.",
+          "position": 1
+        },
+        {
+          "text": "Flag stores where both links are down or telemetry has stopped arriving.",
+          "position": 2
+        }
+      ],
+      "constraints": [
+        {
+          "text": "Use the SD-WAN controller’s read-only API and recorded events from the pilot stores.",
+          "position": 0
+        },
+        {
+          "text": "Keep point-of-sale transactions and cardholder data out of the system.",
+          "position": 1
+        },
+        {
+          "text": "Store timestamps in UTC and display events in the local time of each store.",
+          "position": 2
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Store network map and incident views",
+          "description": "Map store IDs to circuits and design the incident timeline for normal operation, failover and loss of both links.",
+          "amount": "4000",
+          "dueDate": "2026-11-12T00:00:00.000Z",
+          "position": 0,
+          "status": "MilestoneCompleted",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.921Z",
+          "developerKey": "nuria",
+          "assignments": [
+            {
+              "developerKey": "nuria",
+              "status": "Accepted",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": "2026-10-12T10:00:00.000Z"
+            }
+          ],
+          "deliveries": [
+            {
+              "description": "The prototype shows a fibre cut at Store 07, the switch to 5G and the return to fibre. The site map distinguishes missing data from a confirmed outage.",
+              "status": "Accepted",
+              "submittedAt": "2026-11-26T10:00:00.000Z",
+              "reviewedAt": "2026-11-27T10:00:00.000Z",
+              "reviewReason": null,
+              "url": "https://deliveries.smarter.example/brava-commerce/milestone-1/v1"
+            }
+          ]
+        },
+        {
+          "title": "Customer portal for SD-WAN monitoring",
+          "description": "Build the store list and link detail view with round-trip time, packet loss and a timeline of failover events.",
+          "amount": "8500",
+          "dueDate": "2026-12-10T00:00:00.000Z",
+          "position": 1,
+          "status": "WaitingClientAcceptSubmission",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.944Z",
+          "developerKey": "sofia",
+          "assignments": [
+            {
+              "developerKey": "sofia",
+              "status": "Accepted",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": "2026-10-12T10:00:00.000Z"
+            }
+          ],
+          "deliveries": [
+            {
+              "description": "The portal now shows all 24 stores. Open Store 07 to compare the last fibre probe with the first successful 5G probe and inspect the recovery timeline.",
+              "status": "Submitted",
+              "submittedAt": "2026-11-26T10:00:00.000Z",
+              "reviewedAt": null,
+              "reviewReason": null,
+              "url": "https://deliveries.smarter.example/brava-commerce/milestone-2/v1"
+            }
+          ]
+        },
+        {
+          "title": "Inventory API for fibre and 5G links",
+          "description": "Link each circuit to a store and ingest controller events without creating duplicate outages.",
+          "amount": "9500",
+          "dueDate": "2026-12-20T00:00:00.000Z",
+          "position": 2,
+          "status": "MilestoneCompleted",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-12-08T18:07:29.429Z",
+          "developerKey": "pablo",
+          "assignments": [
+            {
+              "developerKey": "pablo",
+              "status": "Accepted",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": "2026-10-12T10:00:00.000Z"
+            }
+          ],
+          "deliveries": [
+            {
+              "description": "The API maps fibre and 5G circuit IDs to stores. The sample event stream includes a fibre outage and a recovery at Store 07.",
+              "status": "ChangesRequested",
+              "submittedAt": "2026-11-26T10:00:00.000Z",
+              "reviewedAt": "2026-11-27T10:00:00.000Z",
+              "reviewReason": "Please flag events from unknown circuits and add a test showing that a repeated controller event cannot create a second outage.",
+              "url": "https://deliveries.smarter.example/brava-commerce/milestone-3/v1"
+            },
+            {
+              "description": "The importer now flags unknown circuit IDs and ignores repeated event IDs. Replaying the same outage twice produces a single incident. Both cases are covered by regression tests.",
+              "status": "Accepted",
+              "submittedAt": "2026-12-08T18:04:41.452Z",
+              "reviewedAt": "2026-12-08T18:07:29.425Z",
+              "reviewReason": null,
+              "url": "https://deliveries.smarter.example/brava-commerce/milestone-3/v2"
+            }
+          ]
+        },
+        {
+          "title": "Failover pilot and acceptance tests",
+          "description": "Replay outages from three pilot stores and compare portal timings with controller logs, including a case where neither link recovers.",
+          "amount": "6000",
+          "dueDate": "2027-01-08T00:00:00.000Z",
+          "position": 3,
+          "status": "MilestoneInProgress",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.952Z",
+          "developerKey": "adrian",
+          "assignments": [
+            {
+              "developerKey": "adrian",
+              "status": "Accepted",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": "2026-10-12T10:00:00.000Z"
+            }
+          ],
+          "deliveries": []
+        }
+      ],
+      "ratings": []
+    },
+    {
+      "key": "brava-club",
+      "clientKey": "lucia",
+      "consultantKey": "andrea",
+      "title": "Guest Wi-Fi Captive Portal",
+      "summary": "Let visitors connect to in-store Wi-Fi with a temporary access code and a clear session expiry time.",
+      "description": "The pilot covers five stores with separate guest and staff networks. Build a mobile sign-in page and a service that checks vouchers against the existing RADIUS server. Store managers need daily connection counts to plan access point capacity.",
+      "url": null,
+      "projectType": "Web application",
+      "budget": "10k_50k",
+      "deliveryTime": "1_3m",
+      "deliveryDate": null,
+      "status": "ScopeValidationNeeded",
+      "version": 2,
+      "rejectionReason": null,
+      "submittedAt": "2026-10-02T10:00:00.000Z",
+      "reviewedAt": "2026-10-04T10:00:00.000Z",
+      "scopeRejectionReason": null,
+      "scopeSubmittedAt": "2026-10-08T10:00:00.000Z",
+      "scopeReviewedAt": null,
+      "createdAt": "2026-10-01T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:13.955Z",
+      "objectives": [
+        {
+          "text": "Allow visitors to redeem a single-use voucher from a phone.",
+          "position": 0
+        },
+        {
+          "text": "Expire guest access after 60 minutes and explain how to reconnect.",
+          "position": 1
+        },
+        {
+          "text": "Show successful and failed sign-ins by store and hour.",
+          "position": 2
+        }
+      ],
+      "constraints": [
+        {
+          "text": "Use the existing wireless controller and RADIUS test environment.",
+          "position": 0
+        },
+        {
+          "text": "Keep guest traffic on the dedicated guest VLAN, isolated from checkout systems.",
+          "position": 1
+        },
+        {
+          "text": "Exclude device identifiers and browsing history from management reports.",
+          "position": 2
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Mobile Wi-Fi sign-in flow",
+          "description": "Design the captive portal, terms of use and feedback for invalid, expired or previously used vouchers.",
+          "amount": "6000",
+          "dueDate": "2026-12-18T00:00:00.000Z",
+          "position": 0,
+          "status": "CreatingMilestone",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.959Z",
+          "developerKey": null,
+          "assignments": [],
+          "deliveries": []
+        },
+        {
+          "title": "Voucher service and RADIUS integration",
+          "description": "Validate vouchers, set the session timeout and verify that simultaneous requests cannot redeem the same code twice.",
+          "amount": "8000",
+          "dueDate": "2027-01-12T00:00:00.000Z",
+          "position": 1,
+          "status": "CreatingMilestone",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.960Z",
+          "developerKey": null,
+          "assignments": [],
+          "deliveries": []
+        },
+        {
+          "title": "Five-store Wi-Fi pilot",
+          "description": "Test sign-in and expiry on Android and iOS, check guest network isolation and deliver hourly connection reports.",
+          "amount": "4000",
+          "dueDate": "2027-01-25T00:00:00.000Z",
+          "position": 2,
+          "status": "CreatingMilestone",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.961Z",
+          "developerKey": null,
+          "assignments": [],
+          "deliveries": []
+        }
+      ],
+      "ratings": []
+    },
+    {
+      "key": "brava-insights",
+      "clientKey": "lucia",
+      "consultantKey": "andrea",
+      "title": "Indoor Wi-Fi Coverage Mapping",
+      "summary": "Map weak Wi-Fi coverage in warehouse aisles where handheld scanners lose their connection.",
+      "description": "Survey teams collect signal readings at marked positions on warehouse floor plans. Turn those readings into separate 2.4 GHz and 5 GHz maps so the network team can compare coverage before and after repositioning access points.",
+      "url": null,
+      "projectType": "Dashboard",
+      "budget": "10k_50k",
+      "deliveryTime": "1_3m",
+      "deliveryDate": null,
+      "status": "Completed",
+      "version": 18,
+      "rejectionReason": null,
+      "submittedAt": "2026-10-02T10:00:00.000Z",
+      "reviewedAt": "2026-10-04T10:00:00.000Z",
+      "scopeRejectionReason": null,
+      "scopeSubmittedAt": "2026-10-08T10:00:00.000Z",
+      "scopeReviewedAt": "2026-10-10T10:00:00.000Z",
+      "createdAt": "2026-10-01T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:13.963Z",
+      "objectives": [
+        {
+          "text": "Associate each measurement with a floor, survey point, frequency band and access point.",
+          "position": 0
+        },
+        {
+          "text": "Highlight measured locations below the pilot target of −67 dBm.",
+          "position": 1
+        },
+        {
+          "text": "Compare two surveys of the same floor and export a list of aisles for retesting.",
+          "position": 2
+        }
+      ],
+      "constraints": [
+        {
+          "text": "Accept CSV exports from the existing site survey tool.",
+          "position": 0
+        },
+        {
+          "text": "Use the same floor plan scale and coordinate origin for both surveys.",
+          "position": 1
+        },
+        {
+          "text": "Keep unsurveyed areas distinct from measured areas with weak signal.",
+          "position": 2
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Wi-Fi survey data importer",
+          "description": "Validate floor coordinates, band and received signal strength in dBm. Report invalid rows with their source line numbers.",
+          "amount": "5000",
+          "dueDate": "2026-10-28T00:00:00.000Z",
+          "position": 0,
+          "status": "MilestoneCompleted",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.965Z",
+          "developerKey": "pablo",
+          "assignments": [
+            {
+              "developerKey": "pablo",
+              "status": "Accepted",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": "2026-10-12T10:00:00.000Z"
+            }
+          ],
+          "deliveries": [
+            {
+              "description": "The importer accepts both survey exports. A validation report identifies duplicate points, missing signal values and coordinates outside the floor plan.",
+              "status": "Accepted",
+              "submittedAt": "2026-10-28T10:00:00.000Z",
+              "reviewedAt": "2026-10-29T10:00:00.000Z",
+              "reviewReason": null,
+              "url": "https://deliveries.smarter.example/brava-insights/milestone-1/v1"
+            }
+          ]
+        },
+        {
+          "title": "Coverage heatmaps by frequency band",
+          "description": "Overlay measured signal levels on each floor plan and add a before-and-after comparison for selected aisles.",
+          "amount": "7000",
+          "dueDate": "2026-11-09T00:00:00.000Z",
+          "position": 1,
+          "status": "MilestoneCompleted",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.970Z",
+          "developerKey": "sofia",
+          "assignments": [
+            {
+              "developerKey": "sofia",
+              "status": "Accepted",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": "2026-10-12T10:00:00.000Z"
+            }
+          ],
+          "deliveries": [
+            {
+              "description": "Select Warehouse A and toggle between 2.4 GHz and 5 GHz to compare the two surveys. Weak points are outlined and unsurveyed areas remain blank.",
+              "status": "Accepted",
+              "submittedAt": "2026-11-09T10:00:00.000Z",
+              "reviewedAt": "2026-11-10T10:00:00.000Z",
+              "reviewReason": null,
+              "url": "https://deliveries.smarter.example/brava-insights/milestone-2/v1"
+            }
+          ]
+        },
+        {
+          "title": "Coverage verification and field report",
+          "description": "Cross-check displayed readings against raw survey records and export the locations that still fall below the target.",
+          "amount": "3000",
+          "dueDate": "2026-11-20T00:00:00.000Z",
+          "position": 2,
+          "status": "MilestoneCompleted",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.974Z",
+          "developerKey": "adrian",
+          "assignments": [
+            {
+              "developerKey": "adrian",
+              "status": "Accepted",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": "2026-10-12T10:00:00.000Z"
+            }
+          ],
+          "deliveries": [
+            {
+              "description": "The verification sheet matches 30 map points to the original CSV readings. The report lists the remaining weak spots near the loading bays for another survey.",
+              "status": "Accepted",
+              "submittedAt": "2026-11-20T10:00:00.000Z",
+              "reviewedAt": "2026-11-21T10:00:00.000Z",
+              "reviewReason": null,
+              "url": "https://deliveries.smarter.example/brava-insights/milestone-3/v1"
+            }
+          ]
+        }
+      ],
+      "ratings": [
+        {
+          "evaluatorKey": "lucia",
+          "evaluateeKey": "andrea",
+          "kind": "ClientToConsultant",
+          "score": 5,
+          "createdAt": "2026-11-24T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.977Z"
+        },
+        {
+          "evaluatorKey": "andrea",
+          "evaluateeKey": "pablo",
+          "kind": "ConsultantToDeveloper",
+          "score": 5,
+          "createdAt": "2026-11-25T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.979Z"
+        },
+        {
+          "evaluatorKey": "andrea",
+          "evaluateeKey": "sofia",
+          "kind": "ConsultantToDeveloper",
+          "score": 5,
+          "createdAt": "2026-11-25T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.980Z"
+        },
+        {
+          "evaluatorKey": "andrea",
+          "evaluateeKey": "adrian",
+          "kind": "ConsultantToDeveloper",
+          "score": 4,
+          "createdAt": "2026-11-25T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.981Z"
+        }
+      ]
+    },
+    {
+      "key": "brava-partners",
+      "clientKey": "lucia",
+      "consultantKey": "andrea",
+      "title": "Fibre Circuit Provisioning and Handover",
+      "summary": "Coordinate fibre installations with network operators before new retail sites open.",
+      "description": "New stores receive circuits from several carriers. Develop a handover portal that ties each service order to a physical termination point, optical power readings and the result of an end-to-end connectivity test.",
+      "url": null,
+      "projectType": "Web application",
+      "budget": "10k_50k",
+      "deliveryTime": "1_3m",
+      "deliveryDate": null,
+      "status": "ScopingInProgress",
+      "version": 2,
+      "rejectionReason": null,
+      "submittedAt": "2026-10-02T10:00:00.000Z",
+      "reviewedAt": "2026-10-04T10:00:00.000Z",
+      "scopeRejectionReason": null,
+      "scopeSubmittedAt": null,
+      "scopeReviewedAt": null,
+      "createdAt": "2026-10-01T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:13.982Z",
+      "objectives": [
+        {
+          "text": "Track each order from the site survey to service acceptance.",
+          "position": 0
+        },
+        {
+          "text": "Record the carrier reference, fibre termination point and received optical power in dBm.",
+          "position": 1
+        },
+        {
+          "text": "Identify handovers with missing measurements or failed connectivity checks.",
+          "position": 2
+        }
+      ],
+      "constraints": [
+        {
+          "text": "Use the carrier-specific acceptance limits supplied with each order.",
+          "position": 0
+        },
+        {
+          "text": "Restrict each carrier to its own service orders.",
+          "position": 1
+        },
+        {
+          "text": "Support CSV imports from operators without a provisioning API.",
+          "position": 2
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Circuit handover workflow and data model",
+          "description": "Define the records for sites, service orders and optical tests. Prototype the workflow for accepting a handover or requesting a repeat measurement.",
+          "amount": "4500",
+          "dueDate": "2026-12-22T00:00:00.000Z",
+          "position": 0,
+          "status": "CreatingMilestone",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.985Z",
+          "developerKey": null,
+          "assignments": [],
+          "deliveries": []
+        }
+      ],
+      "ratings": []
+    },
+    {
+      "key": "brava-launch",
+      "clientKey": "lucia",
+      "consultantKey": "andrea",
+      "title": "5G Site Survey Planner",
+      "summary": "Compare mobile operators at proposed pop-up stores before selecting a temporary 5G connection.",
+      "description": "Build a website for field technicians to upload measurements from a test handset. The operations team needs to compare signal quality and upload performance at different times of day before ordering a router for each site.",
+      "url": null,
+      "projectType": "Website",
+      "budget": "10k_50k",
+      "deliveryTime": "1_3m",
+      "deliveryDate": null,
+      "status": "WaitingForProposalApproval",
+      "version": 2,
+      "rejectionReason": null,
+      "submittedAt": "2026-11-24T10:00:00.000Z",
+      "reviewedAt": null,
+      "scopeRejectionReason": null,
+      "scopeSubmittedAt": null,
+      "scopeReviewedAt": null,
+      "createdAt": "2026-11-23T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:13.987Z",
+      "objectives": [
+        {
+          "text": "Group survey samples by site, operator, radio band and time of day.",
+          "position": 0
+        },
+        {
+          "text": "Compare 5G SS-RSRP, SS-SINR and measured uplink throughput across operators.",
+          "position": 1
+        },
+        {
+          "text": "Produce a short site report with the preferred router location and any gaps in the survey.",
+          "position": 2
+        }
+      ],
+      "constraints": [
+        {
+          "text": "Use exported field measurements without accessing live operator systems.",
+          "position": 0
+        },
+        {
+          "text": "Keep indoor and outdoor measurements separate.",
+          "position": 1
+        },
+        {
+          "text": "Exclude subscriber numbers and handset identifiers from uploads.",
+          "position": 2
+        }
+      ],
+      "milestones": [],
+      "ratings": []
+    },
+    {
+      "key": "brava-assist",
+      "clientKey": "lucia",
+      "consultantKey": null,
+      "title": "VoIP Call Quality Diagnostics",
+      "summary": "Help the support team investigate choppy calls between stores and the central service desk.",
+      "description": "The voice team wants to correlate reported call problems with packet loss and jitter from RTCP reports. The first prototype should let an engineer select a store and a time window, then compare both directions of a call.",
+      "url": null,
+      "projectType": "Web application",
+      "budget": "10k_50k",
+      "deliveryTime": "1_3m",
+      "deliveryDate": null,
+      "status": "Draft",
+      "version": 4,
+      "rejectionReason": null,
+      "submittedAt": null,
+      "reviewedAt": null,
+      "scopeRejectionReason": null,
+      "scopeSubmittedAt": null,
+      "scopeReviewedAt": null,
+      "createdAt": "2026-11-23T10:00:00.000Z",
+      "updatedAt": "2026-12-11T11:25:40.299Z",
+      "objectives": [
+        {
+          "text": "Display packet loss and jitter separately for incoming and outgoing audio.",
+          "position": 0
+        },
+        {
+          "text": "Match a reported incident to anonymised call records in the same time window.",
+          "position": 1
+        }
+      ],
+      "constraints": [
+        {
+          "text": "Use call metadata only. Do not retain phone numbers or audio recordings.",
+          "position": 0
+        }
+      ],
+      "milestones": [],
+      "ratings": []
+    },
+    {
+      "key": "circularis-monitor",
+      "clientKey": "marcos",
+      "consultantKey": "diego",
+      "title": "LoRaWAN Smart Meter Monitoring",
+      "summary": "Monitor wireless meter readings and locate buildings with poor LoRaWAN reception.",
+      "description": "Circularis receives meter readings every 15 minutes. A single uplink can reach more than one gateway. Build a dashboard that counts each reading once, retains gateway reception data and helps engineers investigate gaps in the time series.",
+      "url": null,
+      "projectType": "Dashboard",
+      "budget": "10k_50k",
+      "deliveryTime": "1_3m",
+      "deliveryDate": null,
+      "status": "ProjectInProgress",
+      "version": 10,
+      "rejectionReason": null,
+      "submittedAt": "2026-10-02T10:00:00.000Z",
+      "reviewedAt": "2026-10-04T10:00:00.000Z",
+      "scopeRejectionReason": null,
+      "scopeSubmittedAt": "2026-10-08T10:00:00.000Z",
+      "scopeReviewedAt": "2026-10-10T10:00:00.000Z",
+      "createdAt": "2026-10-01T10:00:00.000Z",
+      "updatedAt": "2026-12-08T15:01:44.475Z",
+      "objectives": [
+        {
+          "text": "Decode meter uplinks and associate them with the correct building.",
+          "position": 0
+        },
+        {
+          "text": "Compare received signal strength and signal-to-noise ratio across gateways.",
+          "position": 1
+        },
+        {
+          "text": "Alert the operator after three consecutive missed reporting intervals.",
+          "position": 2
+        }
+      ],
+      "constraints": [
+        {
+          "text": "Use anonymised network server exports from the pilot buildings.",
+          "position": 0
+        },
+        {
+          "text": "Preserve reception metadata from every gateway that receives an uplink.",
+          "position": 1
+        },
+        {
+          "text": "Treat a missing reading as a gap rather than zero consumption.",
+          "position": 2
+        }
+      ],
+      "milestones": [
+        {
+          "title": "LoRaWAN uplink decoder",
+          "description": "Decode the meter payload and group gateway receptions of the same uplink using the network server event ID.",
+          "amount": "6500",
+          "dueDate": "2026-11-18T00:00:00.000Z",
+          "position": 0,
+          "status": "MilestoneCompleted",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:13.995Z",
+          "developerKey": "pablo",
+          "assignments": [
+            {
+              "developerKey": "pablo",
+              "status": "Accepted",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": "2026-10-12T10:00:00.000Z"
+            }
+          ],
+          "deliveries": [
+            {
+              "description": "Sample payloads from three buildings decode to the expected meter values. The test log shows a single reading with two gateway receptions for the same uplink.",
+              "status": "Accepted",
+              "submittedAt": "2026-11-26T10:00:00.000Z",
+              "reviewedAt": "2026-11-27T10:00:00.000Z",
+              "reviewReason": null,
+              "url": "https://deliveries.smarter.example/circularis-monitor/milestone-1/v1"
+            }
+          ]
+        },
+        {
+          "title": "Gateway dashboard and missing data alerts",
+          "description": "Display packet reception, RSSI and SNR by gateway. Flag meters with no readings for three consecutive 15-minute intervals.",
+          "amount": "8000",
+          "dueDate": "2026-12-16T00:00:00.000Z",
+          "position": 1,
+          "status": "WaitingClientAcceptSubmission",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-12-08T15:01:44.503Z",
+          "developerKey": "adrian",
+          "assignments": [
+            {
+              "developerKey": "adrian",
+              "status": "Accepted",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": "2026-10-12T10:00:00.000Z"
+            }
+          ],
+          "deliveries": [
+            {
+              "description": "The dashboard shows link quality by building and gateway. The test series for Building B includes a 45-minute gap that triggers an alert and clears when the next packet arrives.",
+              "status": "Submitted",
+              "submittedAt": "2026-12-08T15:01:44.484Z",
+              "reviewedAt": null,
+              "reviewReason": null,
+              "url": "https://deliveries.smarter.example/circularis-monitor/milestone-2/v1"
+            }
+          ]
+        },
+        {
+          "title": "Reporting and operational handover",
+          "description": "Export a weekly report on missing packets and weak links. Document how to distinguish a silent meter from a gateway outage.",
+          "amount": "4500",
+          "dueDate": "2027-01-05T00:00:00.000Z",
+          "position": 2,
+          "status": "MilestoneInProgress",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-12-08T10:54:36.007Z",
+          "developerKey": "andrea",
+          "assignments": [
+            {
+              "developerKey": "andrea",
+              "status": "Accepted",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": "2026-10-12T10:00:00.000Z"
+            }
+          ],
+          "deliveries": []
+        }
+      ],
+      "ratings": []
+    },
+    {
+      "key": "circularis-care",
+      "clientKey": "marcos",
+      "consultantKey": "diego",
+      "title": "Fibre Fault Location Using OTDR",
+      "summary": "Locate faults on the fibre links connecting solar inverters to the site control room.",
+      "description": "Maintenance teams use an optical time-domain reflectometer (OTDR) to inspect fibre runs. Build a portal that compares a new trace with the commissioning record and identifies the nearest splice enclosure for the field crew.",
+      "url": null,
+      "projectType": "Web application",
+      "budget": "10k_50k",
+      "deliveryTime": "1_3m",
+      "deliveryDate": null,
+      "status": "WaitingForTeamAssignment",
+      "version": 8,
+      "rejectionReason": null,
+      "submittedAt": "2026-10-02T10:00:00.000Z",
+      "reviewedAt": "2026-10-04T10:00:00.000Z",
+      "scopeRejectionReason": null,
+      "scopeSubmittedAt": "2026-10-08T10:00:00.000Z",
+      "scopeReviewedAt": "2026-10-10T10:00:00.000Z",
+      "createdAt": "2026-10-01T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:14.003Z",
+      "objectives": [
+        {
+          "text": "Import OTDR event tables and associate each measurement with a fibre route.",
+          "position": 0
+        },
+        {
+          "text": "Compare event distance and loss against the commissioning baseline.",
+          "position": 1
+        },
+        {
+          "text": "Generate a repair ticket with the affected route, nearest enclosure and test direction.",
+          "position": 2
+        }
+      ],
+      "constraints": [
+        {
+          "text": "Accept CSV event tables exported by the field instruments.",
+          "position": 0
+        },
+        {
+          "text": "Account for launch fibre length before estimating the distance to a fault.",
+          "position": 1
+        },
+        {
+          "text": "Use a read-only copy of route records without connecting to plant control equipment.",
+          "position": 2
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Fibre route viewer and fault markers",
+          "description": "Design a route view showing splice locations, test direction and the estimated fault position with its distance uncertainty.",
+          "amount": "7000",
+          "dueDate": "2026-12-22T00:00:00.000Z",
+          "position": 0,
+          "status": "WaitingDeveloperAcceptAssignation",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:14.006Z",
+          "developerKey": "nuria",
+          "assignments": [
+            {
+              "developerKey": "nuria",
+              "status": "Offered",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": null
+            }
+          ],
+          "deliveries": []
+        },
+        {
+          "title": "OTDR event comparison API",
+          "description": "Match trace events to the reference route, account for the launch lead and return changes in insertion loss and estimated location.",
+          "amount": "8500",
+          "dueDate": "2027-01-12T00:00:00.000Z",
+          "position": 1,
+          "status": "WaitingDeveloperAcceptAssignation",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:14.008Z",
+          "developerKey": "pablo",
+          "assignments": [
+            {
+              "developerKey": "pablo",
+              "status": "Offered",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": null
+            }
+          ],
+          "deliveries": []
+        },
+        {
+          "title": "Field validation and technician handover",
+          "description": "Replay known fibre breaks from two solar farms, compare location estimates with repair logs and prepare field instructions.",
+          "amount": "4500",
+          "dueDate": "2027-01-28T00:00:00.000Z",
+          "position": 2,
+          "status": "WaitingDeveloperAcceptAssignation",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:14.010Z",
+          "developerKey": "adrian",
+          "assignments": [
+            {
+              "developerKey": "adrian",
+              "status": "Offered",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": null
+            }
+          ],
+          "deliveries": []
+        }
+      ],
+      "ratings": []
+    },
+    {
+      "key": "horizonte-campus",
+      "clientKey": "elena",
+      "consultantKey": "andrea",
+      "title": "QPSK and 16-QAM Virtual Lab",
+      "summary": "Give students a browser-based lab for exploring digital modulation and noisy radio channels.",
+      "description": "Electronics courses need a practical exercise that students can repeat without a radio bench. Build a simulator that generates QPSK and 16-QAM signals, adds controlled noise and plots the received symbols alongside the measured bit error rate.",
+      "url": null,
+      "projectType": "Web application",
+      "budget": "10k_50k",
+      "deliveryTime": "1_3m",
+      "deliveryDate": null,
+      "status": "Completed",
+      "version": 18,
+      "rejectionReason": null,
+      "submittedAt": "2026-10-02T10:00:00.000Z",
+      "reviewedAt": "2026-10-04T10:00:00.000Z",
+      "scopeRejectionReason": null,
+      "scopeSubmittedAt": "2026-10-08T10:00:00.000Z",
+      "scopeReviewedAt": "2026-10-10T10:00:00.000Z",
+      "createdAt": "2026-10-01T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:14.013Z",
+      "objectives": [
+        {
+          "text": "Generate repeatable exercises using the same bit sequence and noise seed.",
+          "position": 0
+        },
+        {
+          "text": "Compare QPSK and 16-QAM constellations at a fixed energy per bit to noise density ratio.",
+          "position": 1
+        },
+        {
+          "text": "Export simulation settings, error counts and plots for a lab report.",
+          "position": 2
+        }
+      ],
+      "constraints": [
+        {
+          "text": "Run the lab in a desktop browser without a connected radio or additional drivers.",
+          "position": 0
+        },
+        {
+          "text": "Use a simulated additive white Gaussian noise channel and ideal synchronisation.",
+          "position": 1
+        },
+        {
+          "text": "Show the number of transmitted bits alongside every error rate estimate.",
+          "position": 2
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Radio lab interface and guided exercises",
+          "description": "Design the modulation controls and step-by-step exercises for comparing clean and noisy constellations.",
+          "amount": "4500",
+          "dueDate": "2026-10-20T00:00:00.000Z",
+          "position": 0,
+          "status": "MilestoneCompleted",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:14.015Z",
+          "developerKey": "nuria",
+          "assignments": [
+            {
+              "developerKey": "nuria",
+              "status": "Accepted",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": "2026-10-12T10:00:00.000Z"
+            }
+          ],
+          "deliveries": [
+            {
+              "description": "The lab guide takes students through QPSK and 16-QAM with the same input bits. Each exercise includes a reference plot and a question about symbol spacing.",
+              "status": "Accepted",
+              "submittedAt": "2026-10-20T10:00:00.000Z",
+              "reviewedAt": "2026-10-21T10:00:00.000Z",
+              "reviewReason": null,
+              "url": "https://deliveries.smarter.example/horizonte-campus/milestone-1/v1"
+            }
+          ]
+        },
+        {
+          "title": "Interactive constellation and error plots",
+          "description": "Implement the constellation viewer, noise controls and bit error rate chart with labelled axes and exportable results.",
+          "amount": "9000",
+          "dueDate": "2026-11-04T00:00:00.000Z",
+          "position": 1,
+          "status": "MilestoneCompleted",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:14.018Z",
+          "developerKey": "sofia",
+          "assignments": [
+            {
+              "developerKey": "sofia",
+              "status": "Accepted",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": "2026-10-12T10:00:00.000Z"
+            }
+          ],
+          "deliveries": [
+            {
+              "description": "The interactive plots update when the modulation or noise level changes. The example report includes constellation diagrams and measured error counts at three noise levels.",
+              "status": "Accepted",
+              "submittedAt": "2026-11-04T10:00:00.000Z",
+              "reviewedAt": "2026-11-05T10:00:00.000Z",
+              "reviewReason": null,
+              "url": "https://deliveries.smarter.example/horizonte-campus/milestone-2/v1"
+            }
+          ]
+        },
+        {
+          "title": "Modulation simulator and reference tests",
+          "description": "Implement seeded signal generation, noise injection and symbol decisions. Validate the results against known bit sequences and reference curves.",
+          "amount": "6500",
+          "dueDate": "2026-11-16T00:00:00.000Z",
+          "position": 2,
+          "status": "MilestoneCompleted",
+          "createdAt": "2026-10-07T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:14.021Z",
+          "developerKey": "pablo",
+          "assignments": [
+            {
+              "developerKey": "pablo",
+              "status": "Accepted",
+              "reason": null,
+              "assignedAt": "2026-10-11T10:00:00.000Z",
+              "respondedAt": "2026-10-12T10:00:00.000Z"
+            }
+          ],
+          "deliveries": [
+            {
+              "description": "The simulator reproduces each exercise from its saved seed. The test report covers a noiseless round trip and compares simulated QPSK error rates with the theoretical curve.",
+              "status": "Accepted",
+              "submittedAt": "2026-11-16T10:00:00.000Z",
+              "reviewedAt": "2026-11-17T10:00:00.000Z",
+              "reviewReason": null,
+              "url": "https://deliveries.smarter.example/horizonte-campus/milestone-3/v1"
+            }
+          ]
+        }
+      ],
+      "ratings": [
+        {
+          "evaluatorKey": "elena",
+          "evaluateeKey": "andrea",
+          "kind": "ClientToConsultant",
+          "score": 5,
+          "createdAt": "2026-11-24T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:14.024Z"
+        },
+        {
+          "evaluatorKey": "andrea",
+          "evaluateeKey": "nuria",
+          "kind": "ConsultantToDeveloper",
+          "score": 5,
+          "createdAt": "2026-11-25T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:14.026Z"
+        },
+        {
+          "evaluatorKey": "andrea",
+          "evaluateeKey": "sofia",
+          "kind": "ConsultantToDeveloper",
+          "score": 5,
+          "createdAt": "2026-11-25T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:14.027Z"
+        },
+        {
+          "evaluatorKey": "andrea",
+          "evaluateeKey": "pablo",
+          "kind": "ConsultantToDeveloper",
+          "score": 5,
+          "createdAt": "2026-11-25T10:00:00.000Z",
+          "updatedAt": "2026-11-30T20:31:14.028Z"
+        }
+      ]
+    },
+    {
+      "key": "horizonte-connect",
+      "clientKey": "elena",
+      "consultantKey": "diego",
+      "title": "WebRTC Classroom Diagnostics",
+      "summary": "Diagnose poor audio and video quality during live online classes using browser connection statistics.",
+      "description": "Instructors need to tell whether an interrupted class is linked to high latency, packet loss or limited bandwidth. The proposal covers a pre-class connectivity check, live WebRTC metrics, session reports and a possible integration with the existing learning platform.",
+      "url": null,
+      "projectType": "Web application",
+      "budget": "10k_50k",
+      "deliveryTime": "1_3m",
+      "deliveryDate": null,
+      "status": "ProposalRejected",
+      "version": 2,
+      "rejectionReason": "Please limit the pilot to a pre-class test call and a connection summary. Specify the number of simultaneous classrooms and the thresholds for poor audio quality. Defer live monitoring and learning platform integration.",
+      "submittedAt": "2026-11-24T10:00:00.000Z",
+      "reviewedAt": "2026-11-25T10:00:00.000Z",
+      "scopeRejectionReason": null,
+      "scopeSubmittedAt": null,
+      "scopeReviewedAt": null,
+      "createdAt": "2026-11-23T10:00:00.000Z",
+      "updatedAt": "2026-11-30T20:31:14.029Z",
+      "objectives": [
+        {
+          "text": "Measure round-trip time, packet loss and inbound video bitrate during a test call.",
+          "position": 0
+        },
+        {
+          "text": "Give instructors a connection summary and a timeline of quality changes.",
+          "position": 1
+        }
+      ],
+      "constraints": [
+        {
+          "text": "Use browser WebRTC statistics without recording audio or video.",
+          "position": 0
+        },
+        {
+          "text": "Support the browsers already used in the training rooms.",
+          "position": 1
+        }
+      ],
+      "milestones": [],
+      "ratings": []
+    }
+  ]
+}

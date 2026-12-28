@@ -1,0 +1,43 @@
+{
+  "name": "server-auth",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "master:create": "node prisma/create-master.cjs",
+    "db:seed": "prisma db seed",
+    "test": "node --test --test-reporter=spec tests/proposals.test.mjs tests/scope.test.mjs tests/team.test.mjs tests/deliveries.test.mjs",
+    "test:integration": "node tests/run-integration.mjs",
+    "test:profile": "node --test --test-reporter=spec tests/profile-photo.test.mjs",
+    "test:seed": "node --test --test-reporter=spec tests/demo-seed.test.cjs",
+    "test:all": "npm test && npm run test:profile && npm run test:seed && npm run test:integration"
+  },
+  "description": "",
+  "license": "ISC",
+  "keywords": [],
+  "author": "",
+  "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "axios": "^1.14.0",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.1",
+    "express": "^5.1.0",
+    "form-data": "^4.0.5",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "nodemon": "^3.1.10",
+    "prisma": "^6.19.3"
+  },
+  "overrides": {
+    "@prisma/config@6.19.3": {
+      "deepmerge-ts": "8.0.3",
+      "effect": "3.22.6"
+    }
+  }
+}
