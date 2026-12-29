@@ -4,7 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "predev": "node ../dev-deps.mjs client",
+    "dev": "vite --port 5173 --strictPort",
     "build": "vite build",
     "lint": "eslint . --max-warnings 0",
     "preview": "vite preview"

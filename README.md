@@ -6,6 +6,31 @@ Este repositorio contiene la versión desarrollada de la aplicación como Trabaj
 
 Smarter DAO es también el nombre del proyecto general del que forma parte este trabajo. La implementación de este repositorio se centra en la **gestión de proyectos**. La línea de organización descentralizada con Virto y el ecosistema Polkadot se desarrolla por separado y su integración en esta interfaz queda fuera del alcance de esta versión.
 
+## Cómo abrir la demostración
+
+Necesitas **Node.js 24 con npm** y conexión a Internet la primera vez. Si has recibido un ZIP, extráelo completo y conserva `dev-deps.mjs` junto a las dos carpetas.
+
+1. Abre una terminal en `server-auth` y ejecuta `npm run dev`.
+2. Abre otra terminal en `client-spa` y ejecuta `npm run dev`.
+3. Espera a que aparezcan `API escuchando` y la dirección local de Vite. Deja abiertas las dos terminales y entra en **[http://localhost:5173](http://localhost:5173)**.
+
+El primer arranque puede tardar varios minutos. En una copia nueva, la aplicación descarga las dependencias, prepara PostgreSQL portátil y carga los proyectos de ejemplo automáticamente.
+
+### Cuentas para empezar
+
+Elige **Client** para entrar como Lucía (`lucia.navarro@bravaretail.example`) o **Developer** para entrar como Andrea (`andrea.soler@smarter.example`), que también actúa como consultora. La contraseña inicial de ambas es `SmarterDemo!2026`.
+
+Para cerrar la aplicación, pulsa **Ctrl+C** en cada terminal. Para volver a abrirla, repite los dos comandos. Los cambios se conservan en `server-auth/.demo/`. Esta carpeta contiene datos y secretos locales. No la compartas.
+
+### Si la aplicación no arranca
+
+- Si PowerShell bloquea `npm.ps1`, usa `npm.cmd run dev` en la misma carpeta.
+- Si la interfaz se abre pero no puedes iniciar sesión, comprueba que [http://localhost:4000](http://localhost:4000) responde `Auth server OK`. Si PostgreSQL falla, consulta `server-auth/.demo/postgres.log`.
+- Si algún puerto está ocupado, cierra la copia anterior. La interfaz usa el 5173, la API el 4000 y PostgreSQL portátil el 55432.
+- Si ya tienes `server-auth/.env` o una variable de entorno `DATABASE_URL`, el servidor respeta tu conexión y omite la preparación automática de la base de demostración.
+
+El arranque automático se ha probado en Windows x64. También hay binarios de PostgreSQL para Linux y macOS en x64 y ARM64.
+
 ## Funcionalidades
 
 - Registro, inicio y cierre de sesión de clientes y desarrolladores.
@@ -55,6 +80,7 @@ Las operaciones relacionadas se agrupan en transacciones. El campo `Project.vers
 
 ```text
 .
+├── dev-deps.mjs             Preparación automática de dependencias
 ├── client-spa/
 │   ├── .env.example
 │   └── src/
@@ -66,6 +92,8 @@ Las operaciones relacionadas se agrupan en transacciones. El campo `Project.vers
 │       ├── routes/          Rutas del frontend
 │       └── utils/           Funciones auxiliares de presentación
 ├── server-auth/
+│   ├── dev.mjs              Arranque de la API en desarrollo
+│   ├── dev-db/              PostgreSQL portátil para la demostración
 │   ├── .env.example
 │   ├── prisma/              Modelos, migraciones y datos de demostración
 │   ├── src/
@@ -84,105 +112,9 @@ Las operaciones relacionadas se agrupan en transacciones. El campo `Project.vers
 
 En `server-auth/src/api/config/` y `server-auth/src/api/models/` se conserva un adaptador histórico para un backend externo. No participa en el arranque ni en los recorridos actuales, que utilizan PostgreSQL.
 
-## Requisitos
+## Cuentas y proyectos de demostración
 
-- **Node.js 24** y npm. La aplicación se ha comprobado con Node.js **24.24.0**.
-- Una instancia de **PostgreSQL** accesible y una cuenta con permisos para crear las tablas de la base elegida.
-- Dos terminales para ejecutar la API y la interfaz por separado.
-
-Los comandos siguientes parten de la carpeta que contiene `client-spa` y `server-auth`. Los ejemplos de copia utilizan PowerShell; en otros sistemas se puede usar `cp` o copiar los archivos manualmente.
-
-## Instalación y configuración
-
-### 1. Crear la base de datos
-
-Crear una base vacía, por ejemplo `smarter_dao`, desde pgAdmin o una sesión SQL con permisos suficientes:
-
-```sql
-CREATE DATABASE smarter_dao;
-```
-
-Las migraciones crearán su estructura en el paso 3. No es necesario crear las tablas manualmente.
-
-### 2. Preparar las variables de entorno
-
-```powershell
-Copy-Item server-auth/.env.example server-auth/.env
-Copy-Item client-spa/.env.example client-spa/.env
-```
-
-Editar `server-auth/.env` con los datos de conexión y un secreto propio:
-
-```dotenv
-DATABASE_URL="postgresql://USUARIO:CONTRASENA@localhost:5432/smarter_dao?schema=public"
-JWT_SECRET="SUSTITUIR_POR_UN_SECRETO_ALEATORIO"
-JWT_EXPIRES_IN="1h"
-PORT=4000
-```
-
-`USUARIO` y `CONTRASENA` corresponden a una cuenta de PostgreSQL, no a un usuario de la aplicación. Si contienen caracteres especiales, deben codificarse para utilizarlos en una URL.
-
-Para generar un valor aleatorio de `JWT_SECRET`:
-
-```sh
-node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"
-```
-
-En `client-spa/.env`:
-
-```dotenv
-VITE_API_URL="http://localhost:4000"
-```
-
-Los archivos `.env` contienen la configuración local y no se deben publicar. Las variables `VITE_` se incorporan a la interfaz y son visibles en el navegador; los secretos y la conexión a PostgreSQL pertenecen únicamente al servidor.
-
-### 3. Instalar el servidor y aplicar las migraciones
-
-```sh
-cd server-auth
-npm ci
-npx prisma generate
-npx prisma migrate deploy
-```
-
-`generate` prepara Prisma Client y `migrate deploy` aplica las migraciones existentes. Ninguno de estos comandos carga cuentas ni proyectos de demostración.
-
-### 4. Instalar la interfaz
-
-Desde la carpeta del servidor:
-
-```sh
-cd ../client-spa
-npm ci
-```
-
-## Ejecución en local
-
-**Terminal 1**, desde `server-auth`:
-
-```sh
-npm run dev
-```
-
-**Terminal 2**, desde `client-spa`:
-
-```sh
-npm run dev
-```
-
-Abrir [http://localhost:5173](http://localhost:5173). La API escucha por defecto en [http://localhost:4000](http://localhost:4000); su ruta raíz responde `Auth server OK`.
-
-El servidor admite mediante CORS el origen `http://localhost:5173`. Si Vite utiliza otro puerto porque este está ocupado, conviene liberarlo y volver a iniciar la interfaz. Si se cambia intencionadamente el origen, hay que ajustar CORS en `server-auth/src/index.js`. Después de editar las variables del frontend, reiniciar Vite.
-
-## Cargar la demostración
-
-Después de configurar el entorno, instalar las dependencias y aplicar las migraciones, ejecutar desde `server-auth`:
-
-```sh
-npm run db:seed
-```
-
-La carga crea **9 cuentas, 10 proyectos, 20 hitos, 16 asignaciones, 12 entregas y 8 valoraciones**, a partir de la instantánea ficticia incluida en `server-auth/prisma/demo-data.json`. No necesita `pg_restore`, una copia de la base original ni recursos externos.
+En el primer arranque automático, la aplicación crea **9 cuentas, 10 proyectos, 20 hitos, 16 asignaciones, 12 entregas y 8 valoraciones** con los datos ficticios de `server-auth/prisma/demo-data.json`.
 
 La contraseña inicial de todas las cuentas es **`SmarterDemo!2026`**. Seleccionar el acceso **Client** o **Developer** según la tabla; los consultores utilizan Developer.
 
@@ -215,25 +147,21 @@ Los nombres, organizaciones y correos son ficticios. Los enlaces son ilustrativo
 | QPSK and 16-QAM Virtual Lab             | Elena   | Proyecto completado.                                                                                                                        |
 | WebRTC Classroom Diagnostics            | Elena   | Propuesta con cambios solicitados por el consultor.                                                                                         |
 
-### Comportamiento de la carga
+### Cómo volver a los datos iniciales
 
-- Se utiliza una **base vacía y migrada**. Si contiene otros datos y no está instalada la demostración completa, el comando se detiene sin modificarlos.
-- Si ya existen las nueve cuentas y los diez proyectos de demostración, el comando no vuelve a crearlos ni sobrescribe las modificaciones realizadas desde la aplicación, incluso si se han añadido otras cuentas.
-- La inserción se ejecuta en una transacción: un fallo revierte toda la carga.
-- Los identificadores se generan en cada instalación. El historial conserva sus intervalos respecto al día de la carga y las fechas de los hitos pendientes se ajustan para dejar al menos una semana de margen. Las cuentas, proyectos, importes, asignaciones y estados son los de la instantánea.
-- No se ofrece un comando de borrado o reinicio. Para recuperar los escenarios iniciales después de modificarlos, se puede preparar otra base vacía, cambiar `DATABASE_URL`, aplicar las migraciones y volver a cargar la demostración.
+Para recuperar los escenarios iniciales sin perder tus cambios, detén ambas terminales, extrae el ZIP original en otra carpeta y arranca la aplicación desde esa copia. Los cambios de la carpeta anterior se conservarán.
 
 ## Panel maestro opcional
 
-Para crear una cuenta local de supervisión, ejecuta `npm run master:create` en `server-auth` después de aplicar las migraciones y, si usas la demostración, después de cargarla. Guarda la contraseña aleatoria que se muestra una sola vez. El comando admite un correo alternativo mediante `npm run master:create -- correo@dominio.example`. Nunca convierte una cuenta existente en maestro.
+El panel maestro es opcional. Las cuentas de demostración no incluyen una cuenta de supervisión. Si trabajas con una base propia, puedes crearla desde `server-auth` con `npm run master:create`. Guarda la contraseña aleatoria que se muestra una sola vez.
 
 Usa el inicio de sesión general (`/login`). La cuenta `master` solo accede a `/master` y a su API privada. Permite consultar los proyectos, hitos y profesionales, sin intervenir en sus flujos. El registro público sigue limitado a clientes y desarrolladores.
 
 Las gráficas usan los pagos simulados de los hitos desde la asignación del equipo. En **Payments** puedes sumar proyectos completos o hitos individuales sin duplicar importes. La selección solo modifica las gráficas y los totales de la vista. No crea pagos ni cambia el estado de los hitos.
 
-## Probar el ciclo desde cero
+## Probar un proyecto nuevo
 
-También es posible utilizar una base vacía sin cargar la demostración y registrar las cuentas manualmente:
+Puedes crear un proyecto con las cuentas de demostración a partir del paso 4. Si prefieres probar también el registro, empieza por el paso 1.
 
 1. Registrar una cuenta de cliente y completar su perfil.
 2. Registrar una cuenta de desarrollador, completar su información profesional y habilitarla para actuar como consultor. La elegibilidad comprueba nombre, especialidad, conocimientos, experiencia, idiomas y disponibilidad.
@@ -246,9 +174,9 @@ También es posible utilizar una base vacía sin cargar la demostración y regis
 
 Las asignaciones son aleatorias: no se elige manualmente al candidato. Si no hay candidatos elegibles, la propuesta o el hito permanece pendiente y puede reintentarse cuando cambien las condiciones. Para cambiar de participante se puede cerrar sesión e iniciar con la otra cuenta; una misma sesión se comparte entre las pestañas del navegador.
 
-## Pruebas y compilación
+## Pruebas y compilación para desarrollo
 
-Desde `server-auth`:
+Estas comprobaciones son opcionales. Los comandos del servidor se ejecutan desde `server-auth`.
 
 ```sh
 npm test
@@ -285,7 +213,7 @@ Para comprobar la compilación:
 npm run build
 ```
 
-El resultado se genera en `client-spa/dist`. `npm run preview` permite previsualizarlo, pero no sustituye al servidor de la API. Si se utiliza desde un origen distinto de `http://localhost:5173`, es necesario ajustar CORS como se indica en el apartado de ejecución.
+El resultado se genera en `client-spa/dist`. `npm run preview` permite previsualizarlo, pero no sustituye al servidor de la API. Si se utiliza desde un origen distinto de `http://localhost:5173`, es necesario ajustar el origen permitido por CORS en `server-auth/src/index.js`.
 
 ## Alcance y limitaciones
 

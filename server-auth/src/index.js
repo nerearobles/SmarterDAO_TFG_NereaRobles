@@ -39,4 +39,5 @@ app.use((err, _req, res, next) => {
 });
 
 const PORT = process.env.PORT || 4000;
-app.listen(PORT, () => console.log(`API escuchando en http://localhost:${PORT}`));
+const host = process.env.SMARTER_DEMO_LOCAL === "1" ? "127.0.0.1" : undefined;
+app.listen(PORT, host, () => console.log(`API escuchando en http://localhost:${PORT}`));

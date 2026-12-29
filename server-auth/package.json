@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "nodemon src/index.js",
+    "dev": "node dev.mjs",
     "start": "node src/index.js",
     "master:create": "node prisma/create-master.cjs",
     "db:seed": "prisma db seed",
