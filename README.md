@@ -2,7 +2,7 @@
 
 Aplicación web para gestionar proyectos software entre clientes y profesionales autónomos. Permite presentar propuestas, planificar el trabajo mediante hitos, asignar desarrolladores y revisar entregas hasta completar el proyecto.
 
-Este repositorio contiene la versión desarrollada por **Nerea Robles** como Trabajo Fin de Grado en la ETSIT de la Universidad Politécnica de Madrid. Incluye una interfaz React, una API en Node.js y Express y persistencia en PostgreSQL mediante Prisma ORM.
+Este repositorio contiene la versión desarrollada de la aplicación como Trabajo Fin de Grado en la ETSIT de la Universidad Politécnica de Madrid. Incluye una interfaz React, una API en Node.js y Express y persistencia en PostgreSQL mediante Prisma ORM.
 
 Smarter DAO es también el nombre del proyecto general del que forma parte este trabajo. La implementación de este repositorio se centra en la **gestión de proyectos**. La línea de organización descentralizada con Virto y el ecosistema Polkadot se desarrolla por separado y su integración en esta interfaz queda fuera del alcance de esta versión.
 
