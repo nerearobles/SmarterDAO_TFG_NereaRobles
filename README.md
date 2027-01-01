@@ -116,7 +116,7 @@ En `server-auth/src/api/config/` y `server-auth/src/api/models/` se conserva un 
 
 En el primer arranque automático, la aplicación crea **9 cuentas, 10 proyectos, 20 hitos, 16 asignaciones, 12 entregas y 8 valoraciones** con los datos ficticios de `server-auth/prisma/demo-data.json`.
 
-La contraseña inicial de todas las cuentas es **`SmarterDemo!2026`**. Seleccionar el acceso **Client** o **Developer** según la tabla; los consultores utilizan Developer.
+La contraseña inicial de las nueve cuentas de demostración es **`SmarterDemo!2026`**. Los consultores acceden por **Developer**. La contraseña de la cuenta **Maestro** ya creada en este equipo es **`OCCPP-QJ_HCsCKv8ZOYFdpmZ`**. El arranque automático no crea esta cuenta. En otros equipos, `npm run master:create` genera una contraseña distinta.
 
 | Cuenta        | Correo                               | Acceso                |
 | ------------- | ------------------------------------ | --------------------- |
@@ -129,6 +129,7 @@ La contraseña inicial de todas las cuentas es **`SmarterDemo!2026`**. Seleccion
 | Pablo Ríos    | `pablo.rios@smarter.example`         | Developer             |
 | Nuria Vega    | `nuria.vega@smarter.example`         | Developer             |
 | Adrián Costa  | `adrian.costa@smarter.example`       | Developer             |
+| Maestro (opcional) | `maestro@smarter.example` (por defecto) | [Acceso general](http://localhost:5173/login) |
 
 Los nombres, organizaciones y correos son ficticios. Los enlaces son ilustrativos y no corresponden a software externo entregado. Se generan hashes nuevos para la contraseña de demostración; no se distribuyen hashes de la base original ni fotos personales. Estas credenciales están destinadas a la demostración local.
 
