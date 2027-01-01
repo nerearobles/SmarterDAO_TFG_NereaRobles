@@ -60,9 +60,9 @@ Ejecuta seis pruebas de `demo-seed.test.cjs` sobre la carga incluida en
 
 - Coherencia del catálogo ficticio y sus referencias, sin identificadores,
   hashes de contraseña ni fotos personales exportados.
-- Creación de los nueve usuarios y diez proyectos, acceso mediante las rutas
-  reales de login/perfil/proyectos y conservación de los escenarios.
-- Repetición sin duplicar registros ni sobrescribir cambios o cuentas añadidas.
+- Creación de los diez usuarios y diez proyectos, acceso mediante las rutas
+  reales de inicio de sesión, perfiles, proyectos y panel maestro.
+- Repetición y actualización de la demo anterior sin duplicar registros ni sobrescribir cambios o cuentas añadidas.
 - Rechazo de una base con otros datos sin modificarlos.
 - Reversión completa de la transacción si falla una inserción intermedia.
 - Adaptación de fechas para probar los hitos pendientes en instalaciones futuras.

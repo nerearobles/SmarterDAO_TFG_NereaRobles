@@ -247,6 +247,15 @@ async function seedDemo(db, { now = new Date() } = {}) {
   }
 }
 
+// Actualiza solo la demo portátil ya inicializada. Nunca cambia una cuenta existente.
+async function addDemoMaster(db) {
+  const { key, ...master } = data.users.find((user) => user.role === "master");
+  return db.user.createMany({
+    data: [{ ...master, passwordHash: await bcrypt.hash(DEMO_PASSWORD, 10) }],
+    skipDuplicates: true,
+  });
+}
+
 async function main() {
   require("dotenv").config({
     path: path.resolve(__dirname, "../.env"),
@@ -255,18 +264,26 @@ async function main() {
   const { PrismaClient } = require("@prisma/client");
   const db = new PrismaClient();
   try {
+    if (process.argv[2] === "--add-demo-master") {
+      if (process.env.SMARTER_DEMO_LOCAL !== "1") {
+        throw new Error("Esta actualización solo se aplica a la demostración portátil.");
+      }
+      const { count } = await addDemoMaster(db);
+      console.log(count ? "Maestro de demostración añadido." : "Cuenta existente conservada.");
+      return;
+    }
     const result = await seedDemo(db);
     if (result.status === "already-loaded") {
       console.log(
         "La demostración ya está instalada. Se conservan sus datos y cambios.",
       );
     } else {
-      console.log("Demostración creada: 9 cuentas, 10 proyectos y 20 hitos.");
+      console.log(`Demostración creada: ${result.counts.user} cuentas, ${result.counts.project} proyectos y ${result.counts.milestone} hitos.`);
       console.table(
         data.users.map((user) => ({
           nombre: user.name,
           correo: user.email,
-          acceso: user.role === "client" ? "Client" : "Developer",
+          acceso: { client: "Client", dev: "Developer", master: "Maestro (/login)" }[user.role],
         })),
       );
       console.log(`Contraseña inicial de demostración: ${DEMO_PASSWORD}`);
@@ -277,7 +294,7 @@ async function main() {
   }
 }
 
-module.exports = { seedDemo, validateData, data, DEMO_PASSWORD, MODELS };
+module.exports = { seedDemo, addDemoMaster, validateData, data, DEMO_PASSWORD, MODELS };
 if (require.main === module)
   main().catch((error) => {
     console.error(error.message);

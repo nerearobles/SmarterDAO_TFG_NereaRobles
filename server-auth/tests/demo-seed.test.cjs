@@ -12,6 +12,7 @@ require("dotenv").config({
 const { PrismaClient } = require("@prisma/client");
 const {
   seedDemo,
+  addDemoMaster,
   validateData,
   data,
   DEMO_PASSWORD,
@@ -135,7 +136,7 @@ after(async () => {
 
 test("el catálogo contiene solo identidades ficticias y referencias completas", () => {
   validateData(data);
-  assert.equal(data.users.length, 9);
+  assert.equal(data.users.length, 10);
   assert.equal(data.projects.length, 10);
   assert.equal(
     data.projects.flatMap((project) => project.milestones).length,
@@ -151,11 +152,11 @@ test("el catálogo contiene solo identidades ficticias y referencias completas",
   assert.throws(() => validateData(invalid), /usuario desconocido/);
 });
 
-test("la carga crea los escenarios y las nueve cuentas acceden por la API real", async () => {
+test("la carga crea los escenarios y las diez cuentas acceden por la API real", async () => {
   const result = await seedDemo(db, { now });
   assert.equal(result.status, "created");
   assert.deepEqual(result.counts, {
-    user: 9,
+    user: 10,
     project: 10,
     projectObjective: data.projects.flatMap((p) => p.objectives).length,
     projectConstraint: data.projects.flatMap((p) => p.constraints).length,
@@ -172,13 +173,14 @@ test("la carga crea los escenarios y las nueve cuentas acceden por la API real",
       body: JSON.stringify({
         email: user.email,
         password: DEMO_PASSWORD,
-        role: user.role,
+        role: user.role === "master" ? undefined : user.role,
       }),
     });
     assert.equal(response.status, 200, user.email);
     const body = await response.json();
     sessions.set(user.key, { Authorization: `Bearer ${body.token}` });
-    const profile = await fetch(`${baseURL}/api/profile`, {
+    const endpoint = user.role === "master" ? "/api/master/session" : "/api/profile";
+    const profile = await fetch(`${baseURL}${endpoint}`, {
       headers: sessions.get(user.key),
     });
     assert.equal(profile.status, 200);
@@ -277,7 +279,7 @@ test("el maestro ve la cartera completa sin acceder a los flujos de otros roles"
       for (const path of ["/api/master", "/api/master/session"])
         assert.equal((await request(path, token)).status, 403);
     }
-    const token = await login(master.email);
+    const token = await login("maestro@smarter.example");
     const before = await fingerprint(db);
     const session = await request("/api/master/session", token);
     assert.equal((await session.json()).profile.role, "master");
@@ -306,11 +308,12 @@ test("el maestro ve la cartera completa sin acceder a los flujos de otros roles"
     );
     assert.ok(payments.every((m) => m.developer && m.payment.simulated));
     assert.equal(await fingerprint(db), before);
+    const temporaryToken = await login(master.email);
     await db.user.update({
       where: { id: account.id },
       data: { role: "client" },
     });
-    assert.equal((await request("/api/master", token)).status, 401);
+    assert.equal((await request("/api/master", temporaryToken)).status, 401);
   } finally {
     await db.user.delete({ where: { id: account.id } });
   }
@@ -335,7 +338,14 @@ test("una segunda carga no duplica ni pisa cambios o cuentas añadidas", async (
       passwordHash: "test-only",
     },
   });
+  const email = "maestro@smarter.example";
+  await db.user.delete({ where: { email } });
+  assert.equal((await addDemoMaster(db)).count, 1);
+  const restored = await db.user.findUniqueOrThrow({ where: { email } });
+  assert.equal(restored.role, "master");
+  assert.ok(await bcrypt.compare(DEMO_PASSWORD, restored.passwordHash));
   const previous = await fingerprint(db);
+  assert.equal((await addDemoMaster(db)).count, 0);
   assert.equal((await seedDemo(db, { now })).status, "already-loaded");
   assert.equal(await fingerprint(db), previous);
 });

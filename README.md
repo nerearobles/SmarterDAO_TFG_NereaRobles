@@ -114,9 +114,9 @@ En `server-auth/src/api/config/` y `server-auth/src/api/models/` se conserva un 
 
 ## Cuentas y proyectos de demostración
 
-En el primer arranque automático, la aplicación crea **9 cuentas, 10 proyectos, 20 hitos, 16 asignaciones, 12 entregas y 8 valoraciones** con los datos ficticios de `server-auth/prisma/demo-data.json`.
+En el primer arranque automático, la aplicación crea **10 cuentas, 10 proyectos, 20 hitos, 16 asignaciones, 12 entregas y 8 valoraciones** con los datos ficticios de `server-auth/prisma/demo-data.json`.
 
-La contraseña inicial de las nueve cuentas de demostración es **`SmarterDemo!2026`**. Los consultores acceden por **Developer**. La contraseña de la cuenta **Maestro** ya creada en este equipo es **`OCCPP-QJ_HCsCKv8ZOYFdpmZ`**. El arranque automático no crea esta cuenta. En otros equipos, `npm run master:create` genera una contraseña distinta.
+Las diez cuentas de demostración comparten la contraseña inicial **`SmarterDemo!2026`**. Los consultores acceden por **Developer**. Para el maestro, usa el [inicio de sesión general](http://localhost:5173/login).
 
 | Cuenta        | Correo                               | Acceso                |
 | ------------- | ------------------------------------ | --------------------- |
@@ -129,7 +129,7 @@ La contraseña inicial de las nueve cuentas de demostración es **`SmarterDemo!2
 | Pablo Ríos    | `pablo.rios@smarter.example`         | Developer             |
 | Nuria Vega    | `nuria.vega@smarter.example`         | Developer             |
 | Adrián Costa  | `adrian.costa@smarter.example`       | Developer             |
-| Maestro (opcional) | `maestro@smarter.example` (por defecto) | [Acceso general](http://localhost:5173/login) |
+| Maestro       | `maestro@smarter.example`            | [Acceso general](http://localhost:5173/login) |
 
 Los nombres, organizaciones y correos son ficticios. Los enlaces son ilustrativos y no corresponden a software externo entregado. Se generan hashes nuevos para la contraseña de demostración; no se distribuyen hashes de la base original ni fotos personales. Estas credenciales están destinadas a la demostración local.
 
@@ -152,11 +152,11 @@ Los nombres, organizaciones y correos son ficticios. Los enlaces son ilustrativo
 
 Para recuperar los escenarios iniciales sin perder tus cambios, detén ambas terminales, extrae el ZIP original en otra carpeta y arranca la aplicación desde esa copia. Los cambios de la carpeta anterior se conservarán.
 
-## Panel maestro opcional
+## Panel maestro de demostración
 
-El panel maestro es opcional. Las cuentas de demostración no incluyen una cuenta de supervisión. Si trabajas con una base propia, puedes crearla desde `server-auth` con `npm run master:create`. Guarda la contraseña aleatoria que se muestra una sola vez.
+Entra en [http://localhost:5173/login](http://localhost:5173/login) con el correo **`maestro@smarter.example`** y la contraseña **`SmarterDemo!2026`**. La aplicación abre el panel `/master`, donde puedes consultar los proyectos, hitos, profesionales y pagos simulados en modo de solo lectura.
 
-Usa el inicio de sesión general (`/login`). La cuenta `master` solo accede a `/master` y a su API privada. Permite consultar los proyectos, hitos y profesionales, sin intervenir en sus flujos. El registro público sigue limitado a clientes y desarrolladores.
+El arranque automático incluye al maestro tanto en copias nuevas como en demostraciones locales anteriores que aún no tengan ese correo. Si la cuenta ya existe, conserva su contraseña y su rol. Estas credenciales son solo para la demostración local. Las bases propias mantienen su configuración y el registro público sigue limitado a clientes y desarrolladores.
 
 Las gráficas usan los pagos simulados de los hitos desde la asignación del equipo. En **Payments** puedes sumar proyectos completos o hitos individuales sin duplicar importes. La selección solo modifica las gráficas y los totales de la vista. No crea pagos ni cambia el estado de los hitos.
 

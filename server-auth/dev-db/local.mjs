@@ -58,7 +58,12 @@ export function startLocalDb(prisma) {
   prisma("migrate", "deploy");
   if (!existsSync(".demo/ready")) {
     execFileSync(process.execPath, ["prisma/seed-demo.cjs"], { stdio: "inherit" });
-    writeFileSync(".demo/ready", "ok");
+    writeFileSync(".demo/ready", "v2");
+  } else if (readFileSync(".demo/ready", "utf8").trim() === "ok") {
+    execFileSync(process.execPath, ["prisma/seed-demo.cjs", "--add-demo-master"], {
+      stdio: "inherit",
+    });
+    writeFileSync(".demo/ready", "v2");
   }
   console.log("Demo local en http://localhost:5173 · Cuentas de prueba en README.md");
 }
